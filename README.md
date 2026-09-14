@@ -20,7 +20,7 @@ Install dependencies with `npm ci`.
 
 Compiled versions of the fonts for fctx are included, but if you wish to recompile them, you can use `npm run compile-font` for the time and date font.
 
-The complication icons come from two sets: [Weather Icons](https://github.com/erikflowers/weather-icons) for the conditions, and the outlined variant of [Material Symbols](https://github.com/google/material-design-icons) for everything else. Both are compiled into one font by `npm run compile-icon-font`. Which icons go in is the list in `fonts/icons.list` -- a bare name is a Weather Icons class, a `material:` prefix is a file under `fonts/material-symbols` -- and rerunning the recipe regenerates both `resources/Icons.ffont` and the `ICON_*` defines in `src/c/icons.h`. To see how candidates hold up at the sizes the face draws them, `scripts/preview-icons.py` renders a sheet without going near an emulator.
+The complication icons come from two sets: [Weather Icons](https://github.com/erikflowers/weather-icons) for the conditions, and the outlined variant of [Material Symbols](https://github.com/google/material-design-icons) for everything else. Both are compiled into one font by `npm run compile-icon-font`. Which icons go in is the list in `fonts/icons.list` -- a bare name is a Weather Icons class, a `material:` prefix is a file under `fonts/material-symbols` -- and rerunning the recipe regenerates both `resources/Icons.ffont` and the `ICON_*` defines in `src/c/icons.h`.
 
 ## Store screenshots
 
